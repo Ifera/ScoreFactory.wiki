@@ -1,7 +1,5 @@
 **ScoreFactory v3.1.0** brings a lot more to the table as compared to its previous versions.
 
-### How to use
-
 There are different methods available and all have been documented well enough and so here are the steps to get a scoreboard going. 
 
 1. Set the objective to the player via the `ScoreFactory::setObjective()` method.
